@@ -177,6 +177,7 @@ OpenIPC Wiki
 - [Dahua DH-IPC-HFW2449SP-S-IL](en/device-dahua-dh-ipc-hfw2449sp-s-il.md)
 - [Smartwares CIP-37210](en/device-smartwares-cip-37210.md)
 - [Foscam X5](en/device-foscam-x5.md)
+- [Ruision HQ-X06](en/device-ruision-hq-x06.md)
 - [TP-Link Tapo C110](en/device-tapo-c110.md)
 - [TP-Link Tapo C120](en/device-tapo-c120.md)
 - [VStarcam pan/tilt (Hi3518EV200 + GC2023)](en/device-vstarcam-hi3518ev200-gc2023.md)
